@@ -1,0 +1,268 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Configuration>
+	<Feature Name="Toast" Enabled="True" /> <!-- Enables or disables the entire toast notification -->
+	<Feature Name="PendingRebootUptime" Enabled="False" />	<!-- Enables the toast for reminding users of restarting their device if it exceeds the uptime defined in MaxUptimeDays -->
+	<Feature Name="WeeklyMessage" Enabled="True" /> <!-- Enables weekly reminder messages on specified day and hour -->
+    <Feature Name="OSUpgrade" Enabled="True" /> <!-- Enables the toast for reminding users of pending OS Upgrades. The toast will trigger if an OS Upgrade is detected to be pending on the device -->
+	<Option Name="MaxUptimeDays" Value="-6" />	<!-- When using the toast for checking for pending reboots. A reboot is considered pending if computer uptime exceeds the value set here -->
+	<Option Name="WeeklyMessageDay" Value="4" /> <!-- Numeric day(s) when WeeklyMessage should trigger (1=Monday, 2=Tuesday, 3=Wednesday, 4=Thursday, 5=Friday, 6=Saturday, 7=Sunday). Single day: 3 | Multiple days: 1,3,5 | All weekdays: 1,2,3,4,5 -->
+	<Option Name="WeeklyMessageHour" Value="-1" /> <!-- Hour when WeeklyMessage should trigger (-1=any hour during target day, 0-23=specific hour in 24-hour format) -->
+	<Option Name="PendingRebootUptimeText" Enabled="True" />	<!-- Adds an additional group to the toast with text about the uptime of the computer -->
+	<Option Name="CustomNotificationApp" Enabled="True" Value="Brugg Rittmeyer IT"/>	<!-- The app in Windows doing the actual notification. When enabled, uses custom app. When disabled, automatically defaults to PowerShell app for reliable notification delivery -->
+	<Option Name="LogoImageName" Value="https://toast.imab.dk/ToastLogoImageIMAB.png" />  <!-- File name of the image shown as logo in the toast notoification  -->
+	<Option Name="HeroImageName" Value="https://toast.imab.dk/ToastHeroImageIMAB.png" /> <!-- File name of the image shown in the top of the toast notification -->	
+	<Option Name="ActionButton1" Enabled="False" />	<!-- Enables or disables the action button. -->
+	<Option Name="ActionButton2" Enabled="True" />	<!-- Enables or disables the action button. -->
+	<Option Name="DismissButton" Enabled="True" />	<!-- Enables or disables the dismiss button. -->
+	<Option Name="SnoozeButton" Enabled="False" /> <!-- Enabling this option will always enable action button and dismiss button -->
+	<Option Name="Scenario" Type="reminder" />	<!-- Possible values are: reminder | short | long | alarm -->
+	<Option Name="Action1" Value="companyportal:" />	<!-- Action taken when using the Action button. Can be any protocol in Windows -->
+	<Option Name="Action2" Value="https://google.com" />	<!-- Action taken when using the Action button. Can be any protocol in Windows -->
+	<Text Option="MultiLanguageSupport" Enabled="False" /> <!-- Enable support for multiple languages. If set to True, the toast notification will look for the users language culture within the config file -->
+	<en-US> <!-- Default fallback language. This language will be used if MultiLanguageSupport is set to False or if no matching language is found -->
+        <Text Name="PendingRebootUptimeText">Your computer is required to restart due to having exceeded the maximum allowed uptime.</Text> <!-- Text used if the PendingRebootUptimeText Option is enabled -->
+        <Text Name="WeeklyMessageTitle">Weekly reminder</Text> <!-- Title text for weekly message notifications -->
+        <Text Name="WeeklyMessageBody">imab.dk have published new applications to the Company Portal. Go check them out.&#10;&#10;Click 'Open' to launch Company Portal or 'Learn More' to go to our Intranet.</Text> <!-- Body text for weekly message notifications -->
+        <Text Name="OSUpgradeBodyTitle">Windows 11 is available for your device!</Text> <!-- Title text for OS Upgrade notifications -->
+        <Text Name="OSUpgradeBodyMessage"> </Text> <!-- Body text for OS Upgrade notifications --> 
+        <Text Name="ActionButton1">Open</Text>  <!-- Text on the ActionButton if enabled -->
+		<Text Name="ActionButton2">Learn More</Text>  <!-- Text on the ActionButton if enabled -->
+        <Text Name="DismissButton">Dismiss</Text> <!-- Text on the DismissButton if enabled -->
+        <Text Name="SnoozeButton">Snooze</Text> <!-- Text on the SnoozeButton if enabled -->
+        <Text Name="AttributionText">Brugg Rittmeyer IT</Text>
+        <Text Name="HeaderText">Helpdesk kindly reminds you...</Text>
+        <Text Name="TitleText">Your computer needs an upgrade</Text>
+        <Text Name="BodyText1">Our IT department have detected that your device is eligible for an upgrade to Windows 11.</Text>
+        <Text Name="BodyText2">Please contact the Helpdesk to schedule your upgrade.</Text>
+        <Text Name="SnoozeText">Click snooze to be reminded again in:</Text>
+        <Text Name="GreetMorningText">Good morning</Text>
+        <Text Name="GreetAfternoonText">Good afternoon</Text>
+        <Text Name="GreetEveningText">Good evening</Text>
+        <Text Name="MinutesText">Minutes</Text>
+        <Text Name="HourText">Hour</Text>
+        <Text Name="HoursText">Hours</Text>
+        <Text Name="ComputerUptimeText">Computer uptime:</Text>
+        <Text Name="ComputerUptimeDaysText">days</Text>
+    </en-US>
+	<da-DK>
+        <Text Name="PendingRebootUptimeText">Din computer er påkrævet at genstarte, da den har overskredet den maksimale oppetid.</Text> <!-- Text used if the PendingRebootUptimeText Option is enabled -->
+        <Text Name="WeeklyMessageTitle">Weekend Påmindelse</Text> <!-- Title text for weekly message notifications -->
+        <Text Name="WeeklyMessageBody">Det er fredag eftermiddag - Overvej at genstarte din computer i weekenden</Text> <!-- Body text for weekly message notifications -->
+        <Text Name="ActionButton1">Genstart nu</Text>  <!-- Text on the ActionButton if enabled -->
+		<Text Name="ActionButton2">Mere Info</Text>  <!-- Text on the ActionButton if enabled -->
+        <Text Name="DismissButton">Afvis</Text> <!-- Text on the DismissButton if enabled -->
+        <Text Name="SnoozeButton">Udskyd</Text> <!-- Text on the SnoozeButton if enabled -->
+        <Text Name="AttributionText">Brugg Rittmeyer IT</Text>
+        <Text Name="HeaderText">En venlig påmindelse fra Helpdesk</Text>
+        <Text Name="TitleText">Din computer skal genstarte!</Text>
+        <Text Name="BodyText1">Af hensyn til din computers sikkerhed og stabilitet, beder vi dig genstarte din computer snarest muligt.</Text>
+        <Text Name="BodyText2">At genstarte sin computer regelmæssigt, er med til at sikre et sikkert og stabilt Windows. På forhånd tak.</Text>
+        <Text Name="SnoozeText">Klik udskyd for at blive påmindet igen om:</Text>
+        <Text Name="GreetMorningText">Godmorgen</Text>
+        <Text Name="GreetAfternoonText">God eftermiddag</Text>
+        <Text Name="GreetEveningText">Godaften</Text>
+        <Text Name="MinutesText">Minutter</Text>
+        <Text Name="HourText">Time</Text>
+        <Text Name="HoursText">Timer</Text>
+        <Text Name="ComputerUptimeText">Computer oppetid:</Text>
+        <Text Name="ComputerUptimeDaysText">dage</Text>
+    </da-DK>
+    <sv-SE>
+		<Text Name="PendingRebootUptimeText">Din dator behöver startas om då den överskridit den maximala tillåtna upptiden.</Text>	<!-- Text used if the PendingRebootUptimeText Option is enabled -->
+		<Text Name="WeeklyMessageTitle">Helgpåminnelse</Text> <!-- Title text for weekly message notifications -->
+		<Text Name="WeeklyMessageBody">Det är fredag eftermiddag - Överväg att starta om din dator under helgen</Text> <!-- Body text for weekly message notifications -->
+		<Text Name="ActionButton1">Starta Om</Text>	<!-- Text on the ActionButton if enabled -->
+		<Text Name="ActionButton2">Starta Om</Text>	<!-- Text on the ActionButton if enabled -->
+		<Text Name="DismissButton">Stäng</Text>	<!-- Text on the DismissButton if enabled -->
+		<Text Name="SnoozeButton">Påminn</Text>	<!-- Text on the SnoozeButton if enabled -->
+		<Text Name="AttributionText">Brugg Rittmeyer IT</Text>
+		<Text Name="HeaderText">En vänlig påminnelse från IT...</Text>
+		<Text Name="TitleText">Din dator behövs starta om</Text>
+		<Text Name="BodyText1">För att kunna garantera datorns säkerhet och stabilitet ber vi dig att starta om datorn så snart som möjligt.</Text>
+		<Text Name="BodyText2">Att starta om sin dator regelbundet bidrar till en stabilare och säkrare It-miljö. Tack på förhand!</Text>
+		<Text Name="SnoozeText">Klicka på Påminn för att bli påmind igen:</Text>
+		<Text Name="GreetMorningText">God morgon</Text>
+		<Text Name="GreetAfternoonText">God eftermiddag</Text>
+		<Text Name="GreetEveningText">God kväll</Text>
+		<Text Name="MinutesText">Minuter</Text>
+		<Text Name="HourText">Timma</Text>
+		<Text Name="HoursText">Timmar</Text>
+		<Text Name="ComputerUptimeText">Datorns upptid:</Text>
+		<Text Name="ComputerUptimeDaysText">dagar</Text>
+    </sv-SE>
+    <de-DE>
+        <Text Name="PendingRebootUptimeText">Ihr Computer muss neu gestartet werden, da die maximal zulässige Betriebszeit überschritten wurde.</Text>
+        <Text Name="WeeklyMessageTitle">Wöchentliche Erinnerung</Text>
+        <Text Name="WeeklyMessageBody">imab.dk hat neue Anwendungen im Company Portal veröffentlicht. Schauen Sie vorbei.&#10;&#10;Klicken Sie auf 'Öffnen', um das Company Portal zu starten oder auf 'Mehr erfahren', um zu unserem Intranet zu gelangen.</Text>
+        <Text Name="OSUpgradeBodyTitle">Windows 11 ist für Ihr Gerät verfügbar!</Text>
+        <Text Name="OSUpgradeBodyMessage"> </Text>
+        <Text Name="ActionButton1">Öffnen</Text>
+        <Text Name="ActionButton2">Mehr erfahren</Text>
+        <Text Name="DismissButton">Schließen</Text>
+        <Text Name="SnoozeButton">Erinnern</Text>
+        <Text Name="AttributionText">Brugg Rittmeyer IT</Text>
+        <Text Name="HeaderText">Der Helpdesk erinnert Sie freundlich...</Text>
+        <Text Name="TitleText">Ihr Computer benötigt ein Upgrade</Text>
+        <Text Name="BodyText1">Unsere IT-Abteilung hat festgestellt, dass Ihr Gerät für ein Upgrade auf Windows 11 geeignet ist.</Text>
+        <Text Name="BodyText2">Bitte kontaktieren Sie den Helpdesk, um Ihr Upgrade zu planen.</Text>
+        <Text Name="SnoozeText">Klicken Sie auf Erinnern, um erneut erinnert zu werden in:</Text>
+        <Text Name="GreetMorningText">Guten Morgen</Text>
+        <Text Name="GreetAfternoonText">Guten Tag</Text>
+        <Text Name="GreetEveningText">Guten Abend</Text>
+        <Text Name="MinutesText">Minuten</Text>
+        <Text Name="HourText">Stunde</Text>
+        <Text Name="HoursText">Stunden</Text>
+        <Text Name="ComputerUptimeText">Computer-Betriebszeit:</Text>
+        <Text Name="ComputerUptimeDaysText">Tage</Text>
+    </de-DE>
+    <de-CH>
+        <Text Name="PendingRebootUptimeText">Ihr Computer muss neu gestartet werden, da die maximal zulässige Betriebszeit überschritten wurde.</Text>
+        <Text Name="WeeklyMessageTitle">Wöchentliche Erinnerung</Text>
+        <Text Name="WeeklyMessageBody">imab.dk hat neue Anwendungen im Company Portal veröffentlicht. Schauen Sie vorbei.&#10;&#10;Klicken Sie auf 'Öffnen', um das Company Portal zu starten oder auf 'Mehr erfahren', um zu unserem Intranet zu gelangen.</Text>
+        <Text Name="OSUpgradeBodyTitle">Windows 11 ist für Ihr Gerät verfügbar!</Text>
+        <Text Name="OSUpgradeBodyMessage"> </Text>
+        <Text Name="ActionButton1">Öffnen</Text>
+        <Text Name="ActionButton2">Mehr erfahren</Text>
+        <Text Name="DismissButton">Schließen</Text>
+        <Text Name="SnoozeButton">Erinnern</Text>
+        <Text Name="AttributionText">Brugg Rittmeyer IT</Text>
+        <Text Name="HeaderText">Der Helpdesk erinnert Sie freundlich...</Text>
+        <Text Name="TitleText">Ihr Computer benötigt ein Upgrade</Text>
+        <Text Name="BodyText1">Unsere IT-Abteilung hat festgestellt, dass Ihr Gerät für ein Upgrade auf Windows 11 geeignet ist.</Text>
+        <Text Name="BodyText2">Bitte kontaktieren Sie den Helpdesk, um Ihr Upgrade zu planen.</Text>
+        <Text Name="SnoozeText">Klicken Sie auf Erinnern, um erneut erinnert zu werden in:</Text>
+        <Text Name="GreetMorningText">Guten Morgen</Text>
+        <Text Name="GreetAfternoonText">Guten Tag</Text>
+        <Text Name="GreetEveningText">Guten Abend</Text>
+        <Text Name="MinutesText">Minuten</Text>
+        <Text Name="HourText">Stunde</Text>
+        <Text Name="HoursText">Stunden</Text>
+        <Text Name="ComputerUptimeText">Computer-Betriebszeit:</Text>
+        <Text Name="ComputerUptimeDaysText">Tage</Text>
+    </de-CH>
+    <it-IT>
+        <Text Name="PendingRebootUptimeText">È necessario riavviare il computer perché ha superato il tempo massimo di attività consentito.</Text>
+        <Text Name="WeeklyMessageTitle">Promemoria settimanale</Text>
+        <Text Name="WeeklyMessageBody">imab.dk ha pubblicato nuove applicazioni nel Company Portal. Vai a dare un'occhiata.&#10;&#10;Fai clic su 'Apri' per avviare il Company Portal oppure su 'Ulteriori informazioni' per accedere alla nostra Intranet.</Text>
+        <Text Name="OSUpgradeBodyTitle">Windows 11 è disponibile per il tuo dispositivo!</Text>
+        <Text Name="OSUpgradeBodyMessage"> </Text>
+        <Text Name="ActionButton1">Apri</Text>
+        <Text Name="ActionButton2">Ulteriori informazioni</Text>
+        <Text Name="DismissButton">Chiudi</Text>
+        <Text Name="SnoozeButton">Posticipa</Text>
+        <Text Name="AttributionText">Brugg Rittmeyer IT</Text>
+        <Text Name="HeaderText">Promemoria dal Helpdesk...</Text>
+        <Text Name="TitleText">Il tuo computer necessita di un aggiornamento</Text>
+        <Text Name="BodyText1">Il nostro reparto IT ha rilevato che il tuo dispositivo è idoneo per l'aggiornamento a Windows 11.</Text>
+        <Text Name="BodyText2">Contatta l'Helpdesk per pianificare l'aggiornamento.</Text>
+        <Text Name="SnoozeText">Fai clic su Posticipa per ricevere un promemoria tra:</Text>
+        <Text Name="GreetMorningText">Buongiorno</Text>
+        <Text Name="GreetAfternoonText">Buon pomeriggio</Text>
+        <Text Name="GreetEveningText">Buonasera</Text>
+        <Text Name="MinutesText">Minuti</Text>
+        <Text Name="HourText">Ora</Text>
+        <Text Name="HoursText">Ore</Text>
+        <Text Name="ComputerUptimeText">Tempo di attività del computer:</Text>
+        <Text Name="ComputerUptimeDaysText">giorni</Text>
+    </it-IT>
+    <it-CH>
+        <Text Name="PendingRebootUptimeText">È necessario riavviare il computer perché ha superato il tempo massimo di attività consentito.</Text>
+        <Text Name="WeeklyMessageTitle">Promemoria settimanale</Text>
+        <Text Name="WeeklyMessageBody">imab.dk ha pubblicato nuove applicazioni nel Company Portal. Vai a dare un'occhiata.&#10;&#10;Fai clic su 'Apri' per avviare il Company Portal oppure su 'Ulteriori informazioni' per accedere alla nostra Intranet.</Text>
+        <Text Name="OSUpgradeBodyTitle">Windows 11 è disponibile per il tuo dispositivo!</Text>
+        <Text Name="OSUpgradeBodyMessage"> </Text>
+        <Text Name="ActionButton1">Apri</Text>
+        <Text Name="ActionButton2">Ulteriori informazioni</Text>
+        <Text Name="DismissButton">Chiudi</Text>
+        <Text Name="SnoozeButton">Posticipa</Text>
+        <Text Name="AttributionText">Brugg Rittmeyer IT</Text>
+        <Text Name="HeaderText">Promemoria dal Helpdesk...</Text>
+        <Text Name="TitleText">Il tuo computer necessita di un aggiornamento</Text>
+        <Text Name="BodyText1">Il nostro reparto IT ha rilevato che il tuo dispositivo è idoneo per l'aggiornamento a Windows 11.</Text>
+        <Text Name="BodyText2">Contatta l'Helpdesk per pianificare l'aggiornamento.</Text>
+        <Text Name="SnoozeText">Fai clic su Posticipa per ricevere un promemoria tra:</Text>
+        <Text Name="GreetMorningText">Buongiorno</Text>
+        <Text Name="GreetAfternoonText">Buon pomeriggio</Text>
+        <Text Name="GreetEveningText">Buonasera</Text>
+        <Text Name="MinutesText">Minuti</Text>
+        <Text Name="HourText">Ora</Text>
+        <Text Name="HoursText">Ore</Text>
+        <Text Name="ComputerUptimeText">Tempo di attività del computer:</Text>
+        <Text Name="ComputerUptimeDaysText">giorni</Text>
+    </it-CH>
+    <fr-FR>
+        <Text Name="PendingRebootUptimeText">Votre ordinateur doit être redémarré car il a dépassé la durée maximale de fonctionnement autorisée.</Text>
+        <Text Name="WeeklyMessageTitle">Rappel hebdomadaire</Text>
+        <Text Name="WeeklyMessageBody">imab.dk a publié de nouvelles applications dans le Company Portal. Allez y jeter un œil.&#10;&#10;Cliquez sur 'Ouvrir' pour lancer le Company Portal ou sur 'En savoir plus' pour accéder à notre Intranet.</Text>
+        <Text Name="OSUpgradeBodyTitle">Windows 11 est disponible pour votre appareil !</Text>
+        <Text Name="OSUpgradeBodyMessage"> </Text>
+        <Text Name="ActionButton1">Ouvrir</Text>
+        <Text Name="ActionButton2">En savoir plus</Text>
+        <Text Name="DismissButton">Fermer</Text>
+        <Text Name="SnoozeButton">Rappeler</Text>
+        <Text Name="AttributionText">Brugg Rittmeyer IT</Text>
+        <Text Name="HeaderText">Le Helpdesk vous rappelle gentiment...</Text>
+        <Text Name="TitleText">Votre ordinateur nécessite une mise à niveau</Text>
+        <Text Name="BodyText1">Notre service informatique a détecté que votre appareil est éligible à une mise à niveau vers Windows 11.</Text>
+        <Text Name="BodyText2">Veuillez contacter le Helpdesk pour planifier votre mise à niveau.</Text>
+        <Text Name="SnoozeText">Cliquez sur Rappeler pour être notifié à nouveau dans :</Text>
+        <Text Name="GreetMorningText">Bonjour</Text>
+        <Text Name="GreetAfternoonText">Bon après-midi</Text>
+        <Text Name="GreetEveningText">Bonsoir</Text>
+        <Text Name="MinutesText">Minutes</Text>
+        <Text Name="HourText">Heure</Text>
+        <Text Name="HoursText">Heures</Text>
+        <Text Name="ComputerUptimeText">Temps de fonctionnement de l'ordinateur :</Text>
+        <Text Name="ComputerUptimeDaysText">jours</Text>
+    </fr-FR>
+    <fr-CH>
+        <Text Name="PendingRebootUptimeText">Votre ordinateur doit être redémarré car il a dépassé la durée maximale de fonctionnement autorisée.</Text>
+        <Text Name="WeeklyMessageTitle">Rappel hebdomadaire</Text>
+        <Text Name="WeeklyMessageBody">imab.dk a publié de nouvelles applications dans le Company Portal. Allez y jeter un œil.&#10;&#10;Cliquez sur 'Ouvrir' pour lancer le Company Portal ou sur 'En savoir plus' pour accéder à notre Intranet.</Text>
+        <Text Name="OSUpgradeBodyTitle">Windows 11 est disponible pour votre appareil !</Text>
+        <Text Name="OSUpgradeBodyMessage"> </Text>
+        <Text Name="ActionButton1">Ouvrir</Text>
+        <Text Name="ActionButton2">En savoir plus</Text>
+        <Text Name="DismissButton">Fermer</Text>
+        <Text Name="SnoozeButton">Rappeler</Text>
+        <Text Name="AttributionText">Brugg Rittmeyer IT</Text>
+        <Text Name="HeaderText">Le Helpdesk vous rappelle gentiment...</Text>
+        <Text Name="TitleText">Votre ordinateur nécessite une mise à niveau</Text>
+        <Text Name="BodyText1">Notre service informatique a détecté que votre appareil est éligible à une mise à niveau vers Windows 11.</Text>
+        <Text Name="BodyText2">Veuillez contacter le Helpdesk pour planifier votre mise à niveau.</Text>
+        <Text Name="SnoozeText">Cliquez sur Rappeler pour être notifié à nouveau dans :</Text>
+        <Text Name="GreetMorningText">Bonjour</Text>
+        <Text Name="GreetAfternoonText">Bon après-midi</Text>
+        <Text Name="GreetEveningText">Bonsoir</Text>
+        <Text Name="MinutesText">Minutes</Text>
+        <Text Name="HourText">Heure</Text>
+        <Text Name="HoursText">Heures</Text>
+        <Text Name="ComputerUptimeText">Temps de fonctionnement de l'ordinateur :</Text>
+        <Text Name="ComputerUptimeDaysText">jours</Text>
+    </fr-CH>
+    <pl-PL>
+        <Text Name="PendingRebootUptimeText">Komputer wymaga ponownego uruchomienia, ponieważ przekroczył maksymalny dozwolony czas działania.</Text>
+        <Text Name="WeeklyMessageTitle">Cotygodniowe przypomnienie</Text>
+        <Text Name="WeeklyMessageBody">imab.dk opublikował nowe aplikacje w Company Portal. Sprawdź je.&#10;&#10;Kliknij „Otwórz”, aby uruchomić Company Portal lub „Dowiedz się więcej”, aby przejść do naszego intranetu.</Text>
+        <Text Name="OSUpgradeBodyTitle">System Windows 11 jest dostępny dla Twojego urządzenia!</Text>
+        <Text Name="OSUpgradeBodyMessage"> </Text>
+        <Text Name="ActionButton1">Otwórz</Text>
+        <Text Name="ActionButton2">Dowiedz się więcej</Text>
+        <Text Name="DismissButton">Zamknij</Text>
+        <Text Name="SnoozeButton">Przypomnij później</Text>
+        <Text Name="AttributionText">Brugg Rittmeyer IT</Text>
+        <Text Name="HeaderText">Helpdesk uprzejmie przypomina...</Text>
+        <Text Name="TitleText">Twój komputer wymaga aktualizacji</Text>
+        <Text Name="BodyText1">Nasz dział IT wykrył, że Twoje urządzenie kwalifikuje się do aktualizacji do systemu Windows 11.</Text>
+        <Text Name="BodyText2">Skontaktuj się z Helpdeskiem, aby zaplanować aktualizację.</Text>
+        <Text Name="SnoozeText">Kliknij „Przypomnij później”, aby otrzymać przypomnienie za:</Text>
+        <Text Name="GreetMorningText">Dzień dobry</Text>
+        <Text Name="GreetAfternoonText">Dzień dobry</Text>
+        <Text Name="GreetEveningText">Dobry wieczór</Text>
+        <Text Name="MinutesText">Minuty</Text>
+        <Text Name="HourText">Godzina</Text>
+        <Text Name="HoursText">Godziny</Text>
+        <Text Name="ComputerUptimeText">Czas działania komputera:</Text>
+        <Text Name="ComputerUptimeDaysText">dni</Text>
+    </pl-PL>
+</Configuration>
