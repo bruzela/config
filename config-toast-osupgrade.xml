@@ -2,7 +2,7 @@
 <Configuration>
 	<Feature Name="Toast" Enabled="True" /> <!-- Enables or disables the entire toast notification -->
 	<Feature Name="PendingRebootUptime" Enabled="False" />	<!-- Enables the toast for reminding users of restarting their device if it exceeds the uptime defined in MaxUptimeDays -->
-	<Feature Name="WeeklyMessage" Enabled="True" /> <!-- Enables weekly reminder messages on specified day and hour -->
+	<Feature Name="WeeklyMessage" Enabled="False" /> <!-- Enables weekly reminder messages on specified day and hour -->
     <Feature Name="OSUpgrade" Enabled="True" /> <!-- Enables the toast for reminding users of pending OS Upgrades. The toast will trigger if an OS Upgrade is detected to be pending on the device -->
 	<Option Name="MaxUptimeDays" Value="-6" />	<!-- When using the toast for checking for pending reboots. A reboot is considered pending if computer uptime exceeds the value set here -->
 	<Option Name="WeeklyMessageDay" Value="4" /> <!-- Numeric day(s) when WeeklyMessage should trigger (1=Monday, 2=Tuesday, 3=Wednesday, 4=Thursday, 5=Friday, 6=Saturday, 7=Sunday). Single day: 3 | Multiple days: 1,3,5 | All weekdays: 1,2,3,4,5 -->
